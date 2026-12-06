@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Estat&#237;sticas do GitHub de Anderson Mohamed, Rank: C+</title>
-        <desc id="descId">Total de estrelas: 3, Total de Commits  (Ano passado) : 644, Total de PRs: 25, Total de Issues: 0, Contribuiu para (ano passado): 0</desc>
+        <title id="titleId">Estat&#237;sticas do GitHub de Anderson Mohamed, Rank: B-</title>
+        <desc id="descId">Total de estrelas: 3, Total de Commits  (Ano passado) : 671, Total de PRs: 33, Total de Issues: 0, Contribuiu para (ano passado): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 193.31928216457263;
+        stroke-dashoffset: 188.14869294329415;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C+
+          B-
         </text>
       
         </g>
@@ -184,7 +184,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >644</text>
+      >671</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >25</text>
+      >33</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
